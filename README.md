@@ -16,7 +16,7 @@
 
 ## ⚡ Profile
 
-- 🎓 Third-Year Computer Science Undergraduate  
+- 🎓 Final-Year Computer Science Undergraduate  
 - 🚀 Full-Stack Developer (Next.js, React, Express, PostgreSQL)  
 - 🤖 AI Integration using LLM APIs & structured output workflows  
 
