@@ -1,125 +1,109 @@
-<!-- ==================== CYBER-NOIR HEADER ==================== -->
+<h1 align="center">Adityan Rai</h1>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d12,50:2e1065,100:881337&height=210&section=header&text=ADITYAN%20RAI&fontSize=56&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20Engineer%20%7C%20AI%20%26%20LLM%20Systems&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  <strong>Full-Stack Development · AI & LLM Applications · Real-Time Systems</strong>
+</p>
+<p align="center">
+  <a href="https://adityan.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&amp;logo=vercel&amp;logoColor=white" /></a>
+  <a href="https://linkedin.com/in/adityan-rai"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:adityanrai2323@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-18181B?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://leetcode.com/u/adityan05/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&amp;logo=leetcode&amp;logoColor=FFA116" /></a>
+</p>
+
+## About me
+
+I'm a final-year Computer Science and Engineering student graduating in 2027. I enjoy building practical software, from full-stack web applications and real-time communication systems to LLM-powered tools.
+
+- Currently exploring **RAG, AI agents, backend engineering and system design**.
+- Built and deployed three live projects, along with production features for an e-commerce business.
+- Winner of **Binary Hacks 3.0 (2025)** for building an AI-powered healthcare application in a 24-hour hackathon.
+- Second place at **BrawlBits**, a competitive programming event.
+- Open to software engineering and full-stack development opportunities.
+
+## Featured projects
+
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **Resumio** | AI-powered resume analysis with ATS evaluation, structured LLM responses and JWT-secured APIs. Tested with 50+ resumes. <br> `React` `Express.js` `PostgreSQL` `Gemini API` | [Live demo](https://resumio.adityancodes.me) · [Source](https://github.com/Adityan05/resumio) |
+| **Wisp** | Anonymous, time-bound file sharing with access codes, automatic expiration and cloud storage. Handled 150+ file uploads. <br> `Next.js` `PostgreSQL` `Supabase` | [Live demo](https://wisp-pied.vercel.app/) · [Source](https://github.com/Adityan05/Wisp) |
+| **LineChat** | Real-time messaging with private rooms, 6-digit access codes and a separate client-server architecture. 85 ms average production latency. <br> `React` `Express.js` `Socket.IO` | [Live demo](https://linechat-six.vercel.app/) · [Source](https://github.com/Adityan05/linechat) |
+
+## LeetCode & problem solving
+
+<p align="center">
+  <a href="https://leetcode.com/u/adityan05/"><img alt="400+ problems solved" src="https://img.shields.io/badge/400%2B-Problems%20Solved-FFA116?style=flat-square&amp;logo=leetcode&amp;logoColor=white" /></a>
+  <a href="https://leetcode.com/u/adityan05/"><img alt="LeetCode 365 Days Badge" src="https://img.shields.io/badge/Achievement-365%20Days%20Badge-238636?style=flat-square" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=Full-Stack+%26+AI+Systems+Engineer;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;400%2B+LeetCode+%E2%80%A2+Binary+Hacks+3.0+Winner" alt="Typing SVG" />
-</p>
-
-<!-- ==================== SOCIAL & CONTACT BAR ==================== -->
-<p align="center">
-  <a href="https://adityan.tech" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0d0d12?style=for-the-badge&logo=vercel&logoColor=a855f7" />
+  <a href="https://leetcode.com/u/adityan05/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/adityan05?theme=dark&amp;font=Inter&amp;ext=heatmap&amp;animation=false&amp;radius=8" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/adityan05?theme=light&amp;font=Inter&amp;ext=heatmap&amp;animation=false&amp;radius=8" />
+      <img alt="LeetCode solved problems by difficulty, rank and 52-week submission heatmap" src="https://leetcard.jacoblin.cool/adityan05?theme=dark&amp;font=Inter&amp;ext=heatmap&amp;animation=false&amp;radius=8" width="590" />
+    </picture>
   </a>
-  <a href="https://linkedin.com/in/adityan-rai" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0d0d12?style=for-the-badge&logoColor=f43f5e" />
+</p>
+<p align="center"><sub>Problem-solving progress and submission activity · <a href="https://leetcode.com/u/adityan05/">View LeetCode profile</a></sub></p>
+
+## Experience
+
+**Developer Intern · Only and Surely Organic**  
+Aug 2026 – Oct 2026
+
+- Built product search, category and brand pages, filtering, and responsive navigation for a production e-commerce website.
+- Optimized image delivery using compression and WebP conversion, and improved on-page SEO and product discoverability.
+
+## Technical skills
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | ![Languages](https://skillicons.dev/icons?i=cpp,py,js,ts&amp;theme=dark) |
+| Frontend | ![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind&amp;theme=dark) |
+| Backend | ![Backend](https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark) |
+| Databases & caching | ![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase&amp;theme=dark) |
+| Tools & deployment | ![Tools](https://skillicons.dev/icons?i=git,docker,vercel&amp;theme=dark) |
+| AI & LLMs | `Gemini API` · `LangChain` · `RAG` · `ChromaDB` |
+| APIs & real-time | `REST APIs` · `Socket.IO (WebSockets)` · `JWT` · `OAuth` |
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Adityan05">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adityan05&amp;theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adityan05&amp;theme=default" />
+      <img alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adityan05&amp;theme=github_dark" width="46%" />
+    </picture>
   </a>
-  <a href="mailto:adityanrai2323@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0d0d12?style=for-the-badge&logo=gmail&logoColor=a855f7" />
+  <a href="https://github.com/Adityan05?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Adityan05&amp;theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Adityan05&amp;theme=default" />
+      <img alt="GitHub repository language distribution" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Adityan05&amp;theme=github_dark" width="46%" />
+    </picture>
   </a>
-  <a href="https://leetcode.com/u/adityan05" target="_blank">
-    <img src="https://img.shields.io/badge/LEETCODE_(400%2B)-0d0d12?style=for-the-badge&logo=leetcode&logoColor=f43f5e" />
+</p>
+<p align="center">
+  <a href="https://github.com/Adityan05">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adityan05&amp;theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adityan05&amp;theme=default" />
+      <img alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adityan05&amp;theme=github_dark" width="93%" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Adityan05">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Adityan05&amp;theme=github-dark&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Adityan05&amp;theme=default&amp;hide_border=true" />
+      <img alt="GitHub total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=Adityan05&amp;theme=github-dark&amp;hide_border=true" width="590" />
+    </picture>
   </a>
 </p>
 
-<br/>
-
-<!-- ==================== SYSTEM PROFILE ==================== -->
-### `// 01. SYSTEM_PROFILE`
-
-```yaml
-name:       Adityan Rai
-role:       Final-Year B.Tech CSE Undergraduate (Class of 2027)
-focus:      Full-Stack Engineering, Real-Time Systems, LLM Integration & RAG
-experience: Developer Intern @ Only and Surely Organic (Aug 2026 – Oct 2026)
-honors:
-  - "🏆 Binary Hacks 3.0 Winner (2025) — AI-powered healthcare app (24h hackathon)"
-  - "🥈 BrawlBits 2nd Place — Competitive Programming"
-  - "⚡ 400+ DSA problems solved on LeetCode"
-```
-
-<br/>
-
-<!-- ==================== EXPERIENCE ==================== -->
-### `// 02. EXPERIENCE`
-
-> **Developer Intern** — *Only and Surely Organic* `Aug 2026 – Oct 2026`
-> - Shipped production e-commerce features: product search, category & brand pages, filtering, and responsive navigation.
-> - Cut asset payloads via image compression & WebP conversion, resolving production image-loading bottlenecks.
-> - Improved on-page SEO and product discoverability across a shared GitHub codebase.
-
-<br/>
-
-<!-- ==================== FEATURED PROJECTS ==================== -->
-### `// 03. FEATURED_SYSTEMS`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left">◈ Resumio — AI Resume Analyzer</h4>
-      <p>LLM-powered ATS resume evaluation engine using <b>Gemini 2.5 Flash</b> with structured JSON output validation and JWT-secured REST APIs.</p>
-      <p><code>50+ resumes tested</code> • <code>React</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Gemini API</code></p>
-      <p>
-        <a href="https://resumio.adityancodes.me"><img src="https://img.shields.io/badge/LIVE_DEMO-a855f7?style=flat-square&logo=vercel&logoColor=0d0d12" /></a>
-        <a href="https://github.com/Adityan05/resumio"><img src="https://img.shields.io/badge/SOURCE_CODE-1e1b4b?style=flat-square&logo=github&logoColor=f8fafc" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">◈ Wisp — Anonymous File Sharing</h4>
-      <p>Time-bound anonymous file transfer platform with access-code retrieval, automated expiration, and cloud object storage.</p>
-      <p><code>150+ file uploads</code> • <code>Next.js</code> <code>PostgreSQL</code> <code>Supabase</code></p>
-      <p>
-        <a href="https://wisp-pied.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-f43f5e?style=flat-square&logo=vercel&logoColor=0d0d12" /></a>
-        <a href="https://github.com/Adityan05/Wisp"><img src="https://img.shields.io/badge/SOURCE_CODE-1e1b4b?style=flat-square&logo=github&logoColor=f8fafc" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4 align="left">◈ LineChat — Real-Time Messaging Engine</h4>
-      <p>Bidirectional WebSocket chat platform supporting private messaging rooms secured by unique 6-digit access codes on an independent client-server architecture.</p>
-      <p><code>85ms avg production latency</code> • <code>React</code> <code>Express.js</code> <code>Socket.IO</code> <code>WebSockets</code></p>
-      <p>
-        <a href="https://linechat-six.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-a855f7?style=flat-square&logo=vercel&logoColor=0d0d12" /></a>
-        <a href="https://github.com/Adityan05/linechat"><img src="https://img.shields.io/badge/SOURCE_CODE-1e1b4b?style=flat-square&logo=github&logoColor=f8fafc" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ==================== TECH STACK ==================== -->
-### `// 04. TECH_STACK`
+---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nextjs,nodejs,express,tailwind,postgres,mongodb,redis,supabase,docker,git,vercel&perline=8&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI_%26_LLMs-Gemini_API_%7C_LangChain_%7C_RAG_%7C_ChromaDB-0d0d12?style=flat-square&labelColor=3b0764&color=1e1b4b" />
-  <img src="https://img.shields.io/badge/Realtime_%26_Auth-Socket.IO_%7C_REST_%7C_JWT_%7C_OAuth-0d0d12?style=flat-square&labelColor=881337&color=1e1b4b" />
-</p>
-
-<br/>
-
-<!-- ==================== TELEMETRY / ANALYTICS ==================== -->
-### `// 05. TELEMETRY`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adityan05&show_icons=true&hide_border=true&bg_color=0d0d12&title_color=a855f7&icon_color=f43f5e&text_color=e2e8f0&ring_color=a855f7" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adityan05&hide_border=true&background=0d0d12&ring=a855f7&fire=f43f5e&currStreakLabel=a855f7&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" height="165" />
-</p>
-
-<br/>
-
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
-<!-- ==================== CYBER-NOIR FOOTER ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:2e1065,100:0d0d12&height=110&section=footer" width="100%" />
+  <a href="https://adityan.tech">Portfolio</a> · <a href="https://linkedin.com/in/adityan-rai">LinkedIn</a> · <a href="mailto:adityanrai2323@gmail.com">Get in touch</a>
 </p>
