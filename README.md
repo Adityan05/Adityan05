@@ -1,10 +1,10 @@
 <!-- ==================== CYBER-NOIR HEADER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d12,45:2e1065,80:881337,100:0d0d12&height=210§ion=header&text=ADITYAN%20RAI&fontSize=56&fontColor=f8fafc&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%20%E2%97%86%20%20AI%20%26%20LLM%20SYSTEMS&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d12,50:2e1065,100:881337&height=210&section=header&text=ADITYAN%20RAI&fontSize=56&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20Engineer%20%7C%20AI%20%26%20LLM%20Systems&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=A855F7¢er=true&vCenter=true&width=680&lines=Building+production+full-stack+%26+AI-powered+systems;React+%7C+Next.js+%7C+Node.js+%7C+PostgreSQL+%7C+Gemini+API;400%2B+LeetCode+Problems+Solved+%E2%80%A2+Binary+Hacks+3.0+Winner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=Full-Stack+%26+AI+Systems+Engineer;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;400%2B+LeetCode+%E2%80%A2+Binary+Hacks+3.0+Winner" alt="Typing SVG" />
 </p>
 
 <!-- ==================== SOCIAL & CONTACT BAR ==================== -->
@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/PORTFOLIO-0d0d12?style=for-the-badge&logo=vercel&logoColor=a855f7" />
   </a>
   <a href="https://linkedin.com/in/adityan-rai" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0d0d12?style=for-the-badge&logo=linkedin&logoColor=f43f5e" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0d0d12?style=for-the-badge&logoColor=f43f5e" />
   </a>
   <a href="mailto:adityanrai2323@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-0d0d12?style=for-the-badge&logo=gmail&logoColor=a855f7" />
@@ -121,5 +121,5 @@ honors:
 
 <!-- ==================== CYBER-NOIR FOOTER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d12,45:881337,80:2e1065,100:0d0d12&height=110§ion=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:881337,50:2e1065,100:0d0d12&height=110&section=footer" width="100%" />
 </p>
